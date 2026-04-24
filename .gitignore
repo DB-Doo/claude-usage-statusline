@@ -1,0 +1,4 @@
+node_modules/
+.statusline-cache
+.statusline-meta
+.statusline-usage
